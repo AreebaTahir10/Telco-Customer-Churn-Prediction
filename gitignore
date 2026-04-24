@@ -1,0 +1,55 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Dataset (too large / not redistributable — download from Kaggle) ─────────
+*.csv
+*.xlsx
+*.json
+data/
+
+# ── Saved models ──────────────────────────────────────────────────────────────
+*.pkl
+*.joblib
+*.h5
+*.model
+models/
+
+# ── Plot outputs ──────────────────────────────────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.pdf
+plots/
+figures/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+secrets.py
